@@ -1,0 +1,442 @@
+html, body {
+  overflow-x: hidden;
+}
+
+body {
+    margin: 0 16px 10px 16px ;
+    background-color: #BDB6B6;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg);}
+    100% { transform: rotate(360deg);}
+}
+
+.Home-Logo {
+    animation: spin 6s linear infinite;
+    transition: transform 0.3s, filter 0.3s;
+    width: 80px ;
+    height: auto ;
+    outline: 4px solid #007BFF;
+    outline-offset: -2px;
+    border-radius: 45px;
+}
+
+.Home-Logo:hover {
+    transform: scale(1.2) rotate(10deg);
+    filter: hue-rotate(180deg) saturate(2);
+    box-shadow: 0 0 32px 8px #007BFF, 0 0 64px 16px #FFC107;
+}
+
+.News-Logo {
+    animation: spin 6s linear infinite;
+    transition: transform 0.3s, filter 0.3s;
+    width: 80px ;
+    height: auto ;
+    outline: 4px solid #007BFF;
+    outline-offset: -2px;
+    border-radius: 45px;
+}
+
+.News-Logo:hover {
+    transform: scale(1.2) rotate(10deg);
+    filter: hue-rotate(180deg) saturate(2);
+    box-shadow: 0 0 32px 8px #007BFF, 0 0 64px 16px #FFC107;
+}
+
+.Weather-Logo {
+    animation: spin 6s linear infinite;
+    transition: transform 0.3s, filter 0.3s;
+    width: 80px ;
+    height: auto ;
+    outline: 4px solid #007BFF;
+    outline-offset: -2px;
+    border-radius: 45px;
+}
+
+.Weather-Logo:hover {
+    transform: scale(1.2) rotate(10deg);
+    filter: hue-rotate(180deg) saturate(2);
+    box-shadow: 0 0 32px 8px #007BFF, 0 0 64px 16px #FFC107;
+}
+
+
+nav{
+    padding-top: 24px;
+    padding-bottom: 24px;
+    margin-bottom: 3px;
+    color: #C7C7C7;
+    width: 96%;
+    margin: 24px auto;
+    border-radius: 12px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: flex-start;
+    list-style: none;
+    padding: 20px 0;
+    margin: 0;
+    background-color: #C7C7C7;
+}
+
+.about {
+    margin-left: auto;
+}
+
+ nav a {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #333;
+    text-decoration: none;
+    letter-spacing: 1px;
+    padding: 8px 16px;
+    transition: color 0.2s;
+}
+
+nav a:hover{
+    color: darkgrey;
+    text-decoration: underline;
+}
+
+section > div, section > h1 {
+    margin-top: 0;
+}
+
+section{
+    margin: 0;
+    padding: 0;
+}
+
+section h1{
+    padding-top: 1%;
+    padding-bottom: 1%;
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    line-height: 1.2;
+    text-align: center;
+    margin: 1px 0 24px 0;
+    color: #222
+}
+
+.HomeNewsImage {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.FirstParagraph {
+    text-align:center;
+    max-width: 700px;
+    margin: 16px 0;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 1.1rem;
+    font-family: 'Georgia', 'Times New Roman', serif;
+    line-height: 1.6;
+    color: #333;          
+}
+
+.BreakingNewsImage {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.SecondParagraph {    
+    text-align:center;
+    text-align: center;
+    margin: 16px 0;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 700px;
+    font-family: 'Arial Black', 'Times New Roman', serif;
+    font-weight: bold;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: #333;
+}
+
+.ExploreMore {
+    font-family: 'Segoe UI', 'Roboto', 'Arial', sans-serif;
+      font-size: 2rem;
+      color: #000;
+      text-align: center;
+     margin: 32px 0 16px 0;
+      letter-spacing: 1px;
+}
+
+.LastParagraph {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #fff;
+    background-color: #C7C7C7;
+      padding: 16px 24px;
+     border-radius: 12px;
+      text-align: center;
+    margin: 24px auto;
+    max-width: 700px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.SnowRaysImage {
+    display: block;
+    margin: 24px auto;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.18);
+    border: 4px solid #C7C7C7;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.SnowRaysImage:hover{
+    transform: scale(1.05) rotate(-2deg);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+    border-color: #FFC107;
+}
+
+/*-----------------------------WEATHER SITE STYLES--------------------------------*/
+
+.WeatherSummarySection {
+    background-color: #C7C7C7;
+    overflow: visible;
+    padding-left: 28px;
+    width: 90%;
+    padding-right: 100px;
+    padding-bottom: 50px;
+    margin: 0 auto;
+}
+
+.WeatherSummary {
+    padding-right: 28px;
+    margin-bottom: 24px;
+}
+
+.WeatherSummary h1 {
+    text-align: flex-start;
+    margin-bottom: 10px;
+}
+
+.WeatherSummaryBox h2 {
+    text-align: left;
+    padding-left: 0;
+    margin-left: 0;
+}
+
+.WeatherSummaryBox {
+    align-items: center;
+    justify-content: space-between;
+    background-color: #C6C3D8;
+    width: 100%;
+    max-width: 100%;
+    margin-top: 16px;
+    padding: 24px 32px 24px 24px;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.12), 0 1.5px 6px rgba(0,123,255,0.10);
+    box-sizing: border-box;
+}
+.WeatherSummaryFlexRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.WeatherSummaryImage {
+    max-width: 600px;      /* or your preferred size */
+    flex: 0 0 auto;
+    overflow: hidden;
+    margin-left: 24px;     /* optional, for spacing */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.WeatherSummaryImage img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.WeatherSummaryText {
+  flex: 1 1 0;
+  text-align: left;
+  max-width: 60%;
+min-width: 0;
+}
+
+.FiveDayForecast {
+    background-color: #C6C3D8;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.12), 0 1.5px 6px rgba(0,123,255,0.10);
+    box-sizing: border-box;
+    max-width: 100%;
+    width: 100%;
+    padding-right: 30px;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.12), 0 1.5px 6px rgba(0,123,255,0.10);
+    box-sizing: border-box;
+    padding-bottom: 20px;
+}
+
+.ForecastTitle {
+    text-align: center;
+    margin: 2rem 0;
+}
+
+.FiveDayForecastCity {
+    text-align: center;
+}
+
+.DaysOfTheWeek {
+  display: flex;
+  justify-content: space-evenly; /* or use space-around/space-evenly for different spacing */
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.DaysOfTheWeek img {
+    width: 70px;
+}
+/*__________________________ Latest News_____________________ */
+
+.latest-news-header {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    line-height: 1.2;
+    margin-top: 20px;
+    color: #222;
+} 
+
+.news-main-image {
+    width: 750px;
+    height: auto;
+    margin-bottom: 24px;
+    max-width: 100%;
+}
+
+.NewsMainContainer {
+  height: 70vh;       /* or remove height for natural flow */
+  width: 100%;          /* Full width */
+  display: flex;        /* Optional: for layout inside */
+  flex-direction: column;
+  justify-content: center; /* Vertically center content */
+  align-items: center;     /* Horizontally center content */
+  box-sizing: border-box;
+  padding-bottom: 24px;        /* Optional: padding inside the container */
+}
+
+.latest-news-background {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end; /* pushes .columns-containers to the bottom */
+}
+
+.charliepic {
+    width: 500px;
+    height: auto;
+    margin: 0 auto 16px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.18);
+    }
+
+  .columns-containers {
+    height: 50vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch; /* Make all columns the same height */
+    gap: 16px;
+}
+
+/* Style for images inside the small news boxes */
+.charliepic,
+.cancer-img,
+.pizza-img,
+.kids-img {
+    width: 100%;
+    max-width: 120px;
+    height: 80px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 8px auto;
+    border-radius: 8px;
+}
+/* Optional: Make the boxes a fixed size for consistency */
+.FirstBox,
+.SecondBox,
+.ThirdBox,
+.LastBox {
+    max-width: 140px;
+    min-width: 100px;
+    min-height: 180px;
+    max-height: 220px;
+    padding: 12px;
+    box-sizing: border-box;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 8px;
+}
+
+.FirstBox,
+.SecondBox {
+    max-width: 140px;
+    min-width: 100px;
+    min-height: 220px;
+    max-height: 320px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 12px;
+    box-sizing: border-box;
+    justify-content: flex-start;
+}
+
+.ThirdBox {
+    max-width: 140px;
+    min-width: 100px;
+    min-height: 240px;   /* Reduced height for short content */
+    max-height: 140px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 12px;
+    box-sizing: border-box;
+    justify-content: flex-start;
+}
+
+.LastBox {
+    width: 220px;
+    height: auto;
+    min-height: 920px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 12px;
+    box-sizing: border-box;
+    margin: 0 8px;
+    /* Removed overflow-y: auto; to prevent scroll bar */
+}
+
+.kids-img {
+    width: 100%;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Latest Weather</title>
+ </head>
+ <body>
+    <img class="Weather-Logo" src="Images/Improved_Logo.png" alt="Website-Logo">
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Weather.html">Weather</a></li>
+                <li><a href="News.html">News</a></li>
+                <li class="about"><a>About</a></li>
+            </ul>           
+        </nav>
+    </header>
+    <br>
+    <div class="LatestWeatherContainer" alt="BOTH_SECTIONS">
+        <section class="WeatherSummarySection">
+            <section class="WeatherSummary" alt="Weather Summary">
+                <h1><em>Latest Weather</em></h1>
+                <div class="WeatherSummaryBox" alt="Weather Summary Box">
+                    <h2>Weather Summary</h2>
+                    <div class="WeatherSummaryFlexRow">
+                        <div class="WeatherSummaryText">
+                            <h3>Tooele</h3>
+                            <div class="Currently"><p>Currently: <span>Cloudy</span></p></div>
+                            <div class="Temperature"><p>Temperature: <span>82</span>°F</p></div>
+                            <div class="FeelsLike"><p>Wind Chill: <span>80</span>°F</p></div>
+                            <div><p>Humidity: <span>45</span>%</p></div>
+                            <div><p>Wind Speed: <span>5</span>mph</p></div>
+                        </div>
+                        <div class="WeatherSummaryImage">
+                            <img src="Images/WeatherSummaryImage.webp" alt="Snow Accumulation Image">
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="FiveDayForecast">
+                <header class="Subheadings">
+                    <h2 class="ForecastTitle">5 Day Forecast</h2>
+                    <h3 class="FiveDayForecastCity">Tooele</h3>
+                </header>
+                <div class="DaysOfTheWeek">
+                    <div class="MONDAY-container" alt="Day1">
+                        <h4 class="monday-header">MONDAY</h4>
+                        <p>High: <span>87</span>°F</p>
+                        <p>Low: <span>79</span>°F</p>
+                        <img class="weather-icon-monday" src="Images/PartlySunny.png">
+                    </div>
+                    <div class="TUESDAY-container" alt="Day2">
+                        <h4 class="tuesday-header">TUESDAY</h4>
+                        <p>High: <span>85</span>°F</p>
+                        <p>Low: <span>78</span>°F</p>
+                        <img class="weather-icon-tuesday" src="Images/Sunny.png">
+                    </div>
+                    <div class="WEDNESDAY-container" alt="Day3">
+                        <h4 class="wednesday-header">WEDNESDAY</h4>
+                        <p>High: <span>82</span>°F</p>
+                        <p>Low: <span>75</span>°F</p>
+                        <img class="weather-icon-wednesday" src="Images/Sunny.png">
+                    </div>
+                    <div class="THURSDAY-container" alt="Day4">
+                        <h4 class="thursday-header">THURSDAY</h4>
+                        <p>High: <span>78</span>°F</p>
+                        <p>Low: <span>72</span>°F</p>
+                        <img class="weather-icon-thursday" src="Images/Raining.png">
+                    </div>
+                    <div class="FRIDAY-container" alt="Day5">
+                        <h4 class="friday-header">FRIDAY</h4>
+                        <p>High: <span>77</span>°F</p>
+                        <p>Low: <span>68</span>°F</p>
+                        <img class="weather-icon-friday" src="Images/Snowing.png">
+                    </div>
+                </div>
+            </section>                
+        </section>
+    </div>
+    <p>&copy; 2025 Weather & News Webpage. All rights reserved.</p>
+</body>
+ </html>
